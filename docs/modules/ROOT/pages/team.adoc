@@ -18,6 +18,10 @@ Meet the members of the Adesso Banking Team.
 |Alok
 |Associate
 |Java, Quarkus
+
+|Catherine
+|Senior Associate
+|Java, Quarkus
 |===
 
 == Areas of Responsibility
