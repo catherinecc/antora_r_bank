@@ -14,9 +14,6 @@ Meet the members of the Adesso Banking Team.
 |Java Lead
 |Java, Quarkus
 
-|Catherine
-|Senior Associate
-|Java, Quarkus
 
 |Alok
 |Associate

@@ -12,7 +12,7 @@ The Adesso Banking Team contributes to multiple banking initiatives, delivering 
 
 |Integration Project
 |Dev, Test, Deployment
-|Sooraj, Catherine, Alok
+|Sooraj, Alok
 
 |Automation Test Project
 |Dev, Test, Deployment

@@ -10,8 +10,7 @@ Release Date: July 2026
 
 === Highlights
 
-* Initial version of the team documentation.
-* Introduced Antora project structure.
+* Alok joined as Associate.
 
 === Team
 
