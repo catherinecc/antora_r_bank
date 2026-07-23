@@ -10,13 +10,13 @@ The Adesso Banking Team contributes to multiple banking initiatives, delivering 
 |===
 |Project |Description |Members
 
-|RB Bank Project
+|Integration Project
 |Dev, Test, Deployment
 |Sooraj, Catherine, Alok
 
-|SC Bank Project
+|Automation Test Project
 |Dev, Test, Deployment
-|Tamil, Rekha
+|Vino, Alex
 
 |===
 
